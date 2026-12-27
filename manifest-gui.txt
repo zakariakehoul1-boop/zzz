@@ -1,0 +1,3 @@
+Main-Class: InterfaceGraphique
+Class-Path: Lib/metadata-extractor-2.22.0.jar Lib/xmpcore-6.1.11.jar
+

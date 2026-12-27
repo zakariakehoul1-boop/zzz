@@ -1,0 +1,2 @@
+Main-Class: Main
+Class-Path: lib/metadata-extractor-2.22.0.jar
